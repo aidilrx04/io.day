@@ -1,0 +1,9 @@
+{
+  "subdomain": "avenmark",
+  "owner": {
+    "email": "avenmark@outlook.com"
+  },
+  "record": {
+    "CNAME": "cname.vercel-dns.com"
+  }
+}
